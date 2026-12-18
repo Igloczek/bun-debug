@@ -1,4 +1,5 @@
-FROM oven/bun:1.3.1
+ARG BUN_VERSION=1.5.0
+FROM oven/bun:${BUN_VERSION}
 RUN apt-get update && apt-get install -y python3 build-essential
 
 WORKDIR /usr/src/app
